@@ -1,4 +1,4 @@
-# Welcome to the Wiki of Rhman (Me)
+# Welcome
 
 This wiki serves as the central hub for documenting all of my private projects. Here, you’ll find detailed guides, architecture insights, setup instructions, and usage notes for each application in my development ecosystem. The goal is to provide clear, organized information for me in the future, anyone exploring my work or collaborating on these projects.
 
