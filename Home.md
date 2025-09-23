@@ -2,6 +2,8 @@
 
 This wiki serves as the central hub for documenting all of my private projects. Here, you’ll find detailed guides, architecture insights, setup instructions, and usage notes for each application in my development ecosystem. The goal is to provide clear, organized information for me in the future, anyone exploring my work or collaborating on these projects.
 
+[rhman-ibrahim](https://github.com/rhman-ibrahim/rhman-ibrahim/blob/main/README.md)
+
 ## Overview
 
 This documentation hub provides a centralized repository for all my development projects. Each project follows a consistent documentation structure to ensure clarity and ease of navigation. The ecosystem consists of multiple interconnected applications, each serving specific purposes while maintaining cohesive integration.
