@@ -24,25 +24,19 @@ Each project listed below has its own dedicated page with detailed documentation
 
 ## Guide
 
-Use the links below to navigate between the project, and for quick links use the side-bar menu.
-
-|Project|API|UI|
-|--|--|--|
-|**Identity**|[View](https://github.com/rhman-ibrahim/rhman-ibrahim/wiki/Identity)|[View](https://github.com/rhman-ibrahim/rhman-ibrahim/wiki/Identity-UI)|
-|**HarborFlow**|[View](https://github.com/rhman-ibrahim/rhman-ibrahim/wiki/HarborFlow)|[View](https://github.com/rhman-ibrahim/rhman-ibrahim/wiki/HarborFlow-UI)|
-|**Chat**|[View](https://github.com/rhman-ibrahim/rhman-ibrahim/wiki/Chat)|[View](https://github.com/rhman-ibrahim/rhman-ibrahim/wiki/Chat-UI) |
-|**ECom**|[View](https://github.com/rhman-ibrahim/rhman-ibrahim/wiki/ECom)|[View](https://github.com/rhman-ibrahim/rhman-ibrahim/wiki/ECom-UI)|
-|**Portal**|[View](https://github.com/rhman-ibrahim/rhman-ibrahim/wiki/Portal)|[View](https://github.com/rhman-ibrahim/rhman-ibrahim/wiki/Portal-UI)|
+These public documentations differ slightly from the repositories’ internal documentation. They are designed to balance technical information with user-facing details while avoiding exposure of sensitive project specifics.
 
 ---
 
 ## Instructions
 
+1. Use the pages side menu to browse the project documentation pages.
+2. For quick links use the side menu to browse specific sections.
+3. To browse the tasks view the project [board](https://github.com/users/rhman-ibrahim/projects/8).
+
 ---
 
 ## Notes
-
-### Contact
 
 For questions or feedback about any project, feel free to reach out. Suggestions and collaborative ideas are always welcome.
 
